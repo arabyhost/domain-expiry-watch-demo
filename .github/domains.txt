@@ -4,3 +4,4 @@ example.com
 
 # A public test site of badssl.com whose certificate has ended
 expired.badssl.com
+self-signed.badssl.com
