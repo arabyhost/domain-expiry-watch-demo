@@ -1,0 +1,6 @@
+# One name on a line. A line that starts with # is a note.
+arabyhost.com
+example.com
+
+# A public test site of badssl.com whose certificate has ended
+expired.badssl.com
